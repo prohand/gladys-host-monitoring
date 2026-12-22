@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.4.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [2.4.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -151,7 +155,8 @@ First public release.
 - Détecter les appareils créés avec d'anciennes fonctionnalités
 - Publier un instantané complet quand l'appareil est créé
 
-[Unreleased]: https://github.com/prohand/gladys-host-monitoring/compare/v2.4.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-host-monitoring/compare/v2.4.4...HEAD
+[2.4.4]: https://github.com/prohand/gladys-host-monitoring/compare/v2.4.3...v2.4.4
 [2.4.3]: https://github.com/prohand/gladys-host-monitoring/compare/v2.4.2...v2.4.3
 [2.4.2]: https://github.com/prohand/gladys-host-monitoring/compare/v2.4.1...v2.4.2
 [2.4.1]: https://github.com/prohand/gladys-host-monitoring/compare/v2.4.0...v2.4.1
